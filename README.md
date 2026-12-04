@@ -2,8 +2,8 @@
 
 **Student:** Cem Dudu (101496484) · COMP 3123 Full Stack Development I · Lab Test 2
 
-**Live app:** LIVE_URL_HERE
-**GitHub:** GITHUB_URL_HERE
+**Live app:** https://101496484comp3123labtest2.vercel.app
+**GitHub:** https://github.com/Cem-Gbc/101496484_comp3123_labtest2
 
 ## Description
 A React weather app that shows the current weather and a 5-day forecast for any city.
@@ -32,7 +32,7 @@ coordinates and a 5-day forecast.
 
 ## Setup
 ```bash
-git clone GITHUB_URL_HERE
+git clone https://github.com/Cem-Gbc/101496484_comp3123_labtest2
 cd 101496484_comp3123_labtest2
 npm install
 cp .env.example .env   # then put your OpenWeatherMap key in .env
